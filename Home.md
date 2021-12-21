@@ -1,3 +1,3 @@
 Welcome to the myimouto-plus wiki!
 
-**_WIP_**
+There isn't much here right now but you can check the side bar for more pages.
